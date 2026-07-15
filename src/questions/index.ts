@@ -1,0 +1,20 @@
+import type { Question } from "./types";
+import { q01 } from "./q01-contexts";
+import { q02 } from "./q02-image-scan";
+import { q03 } from "./q03-apiserver-security";
+import { q04 } from "./q04-sa-token";
+import { q05 } from "./q05-cis-benchmark";
+import { q06 } from "./q06-immutable-rootfs";
+import { q07 } from "./q07-psa";
+import { q08 } from "./q08-docker-icc";
+import { q09 } from "./q09-apparmor";
+import { q10 } from "./q10-gvisor";
+import { q11 } from "./q11-secrets";
+import { q12 } from "./q12-image-policy-webhook";
+import { q13 } from "./q13-cilium";
+import { q14 } from "./q14-etcd-encryption";
+import { q15 } from "./q15-ingress-tls";
+import { q16 } from "./q16-falco";
+import { q17 } from "./q17-audit-policy";
+
+export const questions: Question[] = [q01, q02, q03, q04, q05, q06, q07, q08, q09, q10, q11, q12, q13, q14, q15, q16, q17];
